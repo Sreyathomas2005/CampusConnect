@@ -111,6 +111,23 @@ Frontend runs at:
 - Complaint analytics and visualization.
 - Deployment to a cloud platform.
 
+## 📸 Project Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Submit Complaint
+![Submit Complaint](screenshots/submit-complaint.png)
+
+### My Complaints
+![My Complaints](screenshots/my-complaints.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Manage Complaints
+![Manage Complaints](screenshots/manage-complaints.png)
+
 ## Author
 
 **Sreya Mary Thomas**
